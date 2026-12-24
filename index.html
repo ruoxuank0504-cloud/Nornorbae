@@ -485,7 +485,7 @@
   </div>
 
   <!-- 自訂 MP3 背景音樂（請與 index.html 放在同一個資料夾） -->
-  <audio id="bgmAudio" src="All My mine All mine.mp3" loop="" preload="auto"></audio>
+  <audio id="bgmAudio" src="季候風.mp3" loop="" preload="auto"></audio>
 
   <script>
     /* ============== 1. 下雪粒子效果 ============== */
@@ -519,11 +519,11 @@
         bgmAudio.play().then(() => {
           isBgmPlaying = true;
           treeStar.classList.add("playing");
-          gestureStatus.textContent = "♪ BGM ON · All My mine All mine";
+          gestureStatus.textContent = "♪ BGM ON · 季候風";
         }).catch(() => {
           isBgmPlaying = false;
           treeStar.classList.remove("playing");
-          gestureStatus.textContent = "請確認 All My mine All mine.mp3 已上傳至同資料夾";
+          gestureStatus.textContent = "請確認 季候風.mp3 已上傳至同資料夾";
         });
       } else {
         bgmAudio.pause();
